@@ -3,7 +3,7 @@
 
 package:
   name: r-backbone
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: abaf5475e19dc1421d5b521544e12b30d14e6ae279f0995a13e4278796f06c00
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
