@@ -70,29 +70,27 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-24.04-arm']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_ppc64le_r_base4.5
-            DOCKER_IMAGE: quay.io/condaforge/linux-anvil-ppc64le:alma10
+          - CONFIG: osx_arm64_r_base4.5
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
-            build_workspace_dir: build_artifacts
+            build_workspace_dir: /opt/conda-bld
             docker_run_args: 
             free_disk_space: skip
-            os: ubuntu
+            os: macos
             pagefile_size: 0
             resize_partitions: False
-            runs_on: ['ubuntu-latest']
+            runs_on: ['macos-15']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_ppc64le_r_base4.6
-            DOCKER_IMAGE: quay.io/condaforge/linux-anvil-ppc64le:alma10
+          - CONFIG: osx_arm64_r_base4.6
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
-            build_workspace_dir: build_artifacts
+            build_workspace_dir: /opt/conda-bld
             docker_run_args: 
             free_disk_space: skip
-            os: ubuntu
+            os: macos
             pagefile_size: 0
             resize_partitions: False
-            runs_on: ['ubuntu-latest']
+            runs_on: ['macos-15']
             tools_install_dir: ~/miniforge3
           - CONFIG: win_64_r_base4.5
             CF_BUILD_PLATFORM: win-64
